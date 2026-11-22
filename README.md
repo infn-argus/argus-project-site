@@ -10,6 +10,9 @@ The use-case section links to six ARGUS Knowledge Hub walkthroughs: IT services,
 accelerator operations, and the ARGUS service desk, each in English and Italian. Video thumbnails load
 from YouTube, and playback opens on YouTube when selected.
 
+The tutorial section features the complete 11-chapter English and Italian courses
+and embeds the ARGUS YouTube playlist, which also includes the individual chapters.
+
 ## Files
 
 - `index.html` — content and page structure
