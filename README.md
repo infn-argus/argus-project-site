@@ -13,7 +13,7 @@ from YouTube, and playback opens on YouTube when selected.
 The tutorial section features the complete 11-chapter English and Italian courses
 and embeds the ARGUS YouTube playlist, which also includes the individual chapters.
 
-The control room section embeds the operational ARGUS demo for SPARC_LAB and DAΦNE BTF.
+The control room section links to the operational ARGUS demo for SPARC_LAB and DAΦNE BTF through a clickable video preview. Playback opens on YouTube.
 
 ## Files
 
