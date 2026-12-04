@@ -6,8 +6,8 @@ The language switch translates all page sections and updates the shareable `?lan
 
 The graph and AI panels are illustrative presentations of ARGUS Knowledge Hub concepts. The two demo scenarios use synthetic examples. Text is based on the current ARGUS Knowledge Hub repository documentation.
 
-The use-case section links to six ARGUS Knowledge Hub walkthroughs: IT services,
-accelerator operations, and the ARGUS service desk, each in English and Italian. Video thumbnails load
+The use-case section links to eight ARGUS Knowledge Hub walkthroughs: IT services,
+building an IT datacenter from scratch, accelerator operations, and the ARGUS service desk, each in English and Italian. Video thumbnails load
 from YouTube, and playback opens on YouTube when selected.
 
 The tutorial section features the complete 11-chapter English and Italian courses
