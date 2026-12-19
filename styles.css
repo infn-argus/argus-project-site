@@ -45,3 +45,9 @@
 .project-responsible{margin:0 0 25px;color:#d9e7ed;font-size:15px}
 .project-responsible strong{color:#fff}
 .project-responsible a{color:var(--cyan);text-decoration:underline;text-underline-offset:3px}
+
+/* National project objectives */
+.project-objectives{margin-top:48px;padding:34px 40px;background:#e8f0f0;border-left:3px solid var(--orange)}
+.project-objectives h3{margin:13px 0 14px;font-family:var(--display);font-size:clamp(25px,2.5vw,36px);line-height:1.2;letter-spacing:-.04em}
+.project-objectives p{max-width:1000px;margin:0;color:#455c69;font-size:15px;line-height:1.8}
+@media(max-width:520px){.project-objectives{margin-top:35px;padding:25px 22px}.project-objectives p{font-size:14px}}
