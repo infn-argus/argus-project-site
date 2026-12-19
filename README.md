@@ -21,7 +21,7 @@ The control room section links to the operational ARGUS demos for SPARC_LAB and 
 - `styles.css` — responsive design and animations
 - `script.js` — translations, language preference and graph illustration interaction
 - `assets/argus-field-icon.png` — the icon used by the Android application
-- `assets/qr-web-app.png` — QR for the configured production web address
+- `assets/qr-web-app.png` — QR for `https://hub.argus.infn.it`
 - `assets/qr-android-test.png` — QR for the ARGUS Field Google Play listing supplied by the project owner
 
 The Android QR uses `https://play.google.com/store/apps/details?id=it.infn.argus.field`, supplied by the project owner. The page explains that access requires tester approval and links to a prefilled request email for Andrea Michelotti.
