@@ -6,12 +6,15 @@ The language switch translates all page sections and updates the shareable `?lan
 
 The graph and AI panels are illustrative presentations of ARGUS Knowledge Hub concepts. The two demo scenarios use synthetic examples. Text is based on the current ARGUS Knowledge Hub repository documentation.
 
-The use-case section links to eight ARGUS Knowledge Hub walkthroughs: IT services,
-building an IT datacenter from scratch, accelerator operations, and the ARGUS service desk, each in English and Italian. Video thumbnails load
-from YouTube, and playback opens on YouTube when selected.
+The use-case section links to four ARGUS Knowledge Hub walkthroughs: IT services,
+building an IT datacenter from scratch, accelerator operations, and the ARGUS service desk.
+Each card opens the video in the visitor's language and offers the other language as a second link.
+Video thumbnails load from YouTube, and playback opens on YouTube when selected.
 
-The tutorial section features the complete 11-chapter English and Italian courses
-and embeds the ARGUS YouTube playlist, which also includes the individual chapters.
+The course section presents the 20-chapter ARGUS Knowledge Hub course in the visitor's language:
+an embedded playlist, the full course in a single video, and a direct link to every chapter.
+All course and demo video IDs are in the `courses` and `demoVideos` objects in `script.js`; the
+Italian ones are repeated in `index.html` as the default before the script runs.
 
 The control room section links to the operational ARGUS demos for SPARC_LAB and DAΦNE BTF in Italian and English through clickable video previews. Playback opens on YouTube.
 
