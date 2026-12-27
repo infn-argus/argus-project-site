@@ -24,6 +24,7 @@ The control room section links to the operational ARGUS demos for SPARC_LAB and 
 - `styles.css` — responsive design and animations
 - `script.js` — translations, language preference and graph illustration interaction
 - `assets/argus-field-icon.png` — the icon used by the Android application
+- `assets/social-preview.png` — the 1200×630 picture shown when the link is shared
 - `assets/qr-web-app.png` — QR for `https://hub.argus.infn.it`
 - `assets/qr-android-test.png` — QR for the ARGUS Field Google Play listing supplied by the project owner
 
@@ -34,3 +35,5 @@ No build step or runtime service is required. Google Fonts are optional; system 
 The site is part of the ARGUS project and uses the same EUPL-1.2 licence as ARGUS Knowledge Hub. The ARGUS Field icon is copied from the Android application in that repository.
 
 To publish with GitHub Pages, configure this repository's Pages source to the `main` branch and the repository root. The public site and its audience should be reviewed before enabling Pages.
+
+The official address is `https://argus.infn.it/`, which serves this GitHub Pages site; the canonical link and the share preview use it.
